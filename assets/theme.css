@@ -1,0 +1,30 @@
+/* ub Studio shared theme */
+body {
+    background-color: #0B0B0B;
+    color: #F5F1EA;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Services mega menu: opens on hover and on keyboard focus */
+.group:hover .mega-menu,
+.group:focus-within .mega-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Scroll-reveal (only hidden when JS is running, so the page never stays blank) */
+.js .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity .9s ease, transform .9s ease;
+}
+.js .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+    .js .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* Contact form select arrow */
+select option { background: #141414; color: #F5F1EA; }
