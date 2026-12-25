@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About UB Studio | Web Design &amp; Development Studio in Pakistan</title>
+    <meta name="description" content="UB Studio is a founder-led web design and development studio. Strategy first, design with conviction, built to run.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+    <script>document.documentElement.classList.add('js')</script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/tailwind-config.js"></script>
+    <link rel="stylesheet" href="assets/theme.css">
+</head>
+<body class="font-sans relative overflow-x-hidden selection:bg-accent selection:text-white" data-page="about">
+    <div id="site-header"></div>
+
+    <main>
+    <!-- HERO -->
+    <section class="relative flex flex-col items-center justify-center pt-28 pb-12 md:pt-32 md:pb-16 px-6 overflow-hidden" data-group="About - Hero">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-glow/20 blur-[100px] md:blur-[150px] rounded-full pointer-events-none -z-10"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 leading-tight text-textMain" data-edit="about.hero.title" data-label="Main headline ([[word]] = orange italic)" data-accent-class="text-accent font-serif italic font-normal">We know how your customers decide. So we build a digital presence that makes customers <span class="text-accent font-serif italic font-normal" data-accent>choose you.</span></h1>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto mt-4">
+                <a href="#what-next" data-edit-href="about.hero.btn1_link" data-label-href="Button 1 link" class="w-full sm:w-auto bg-accent hover:bg-orange-600 text-white font-medium px-8 py-4 rounded-full transition duration-300 shadow-[0_0_20px_rgba(238,98,11,0.2)] hover:shadow-[0_0_25px_rgba(238,98,11,0.4)] flex items-center justify-center gap-2">
+                    <span data-edit="about.hero.btn1_text" data-label="Button 1 text">Book a call</span> <span aria-hidden="true">&rarr;</span>
+                </a>
+                <a href="index.html#portfolio" data-edit-href="about.hero.btn2_link" data-label-href="Button 2 link" class="w-full sm:w-auto border border-borderSubtle bg-transparent hover:bg-white/5 text-textMain font-medium px-8 py-4 rounded-full transition duration-300 flex items-center justify-center gap-2">
+                    <span data-edit="about.hero.btn2_text" data-label="Button 2 text">See our work</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section id="founder" class="relative bg-darkBg py-24 md:py-32 overflow-hidden border-t border-borderSubtle" data-group="About - Founder">
+        <div class="absolute -top-20 -right-20 w-[300px] h-[300px] md:w-[500px] md:h-[500px] bg-glow/20 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="relative max-w-[90rem] mx-auto px-6 grid lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+            <div class="reveal relative group">
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-glow/30 blur-[120px] rounded-full pointer-events-none transition-all duration-700 group-hover:bg-glow/40"></div>
+                <div class="relative z-10 border border-borderSubtle overflow-hidden rounded-2xl">
+                    <img src="assets/founder.jpg" alt="Usman Babar, Founder of UB Studio" width="1200" height="1490" data-edit-img="about.founder.image" data-label="Founder photo" class="w-full aspect-[4/5] object-cover object-top transition-all duration-700 group-hover:scale-105">
+                </div>
+            </div>
+            <div class="reveal space-y-8">
+                <p class="text-accent uppercase tracking-widest text-xs md:text-sm font-semibold" data-edit="about.founder.eyebrow" data-label="Small top text">Meet the founder</p>
+                <h2 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[0.95] text-textMain" data-edit="about.founder.name" data-label="Name">Usman Babar</h2>
+                <p class="text-textMuted text-sm uppercase tracking-widest" data-edit="about.founder.role" data-label="Role">Founder, UB Studio</p>
+                <p class="text-textMuted text-lg md:text-xl leading-relaxed max-w-xl" data-edit="about.founder.bio" data-label="Bio">UB Studio started as a small passion for design and grew into a strategy-led web studio. I focus on what happens before design: the message, the market and the meaning. When these align, the website carries depth and direction.</p>
+                <p class="text-2xl md:text-3xl font-semibold text-textMain" data-edit="about.founder.tagline" data-label="Tagline ([[word]] = orange italic)" data-accent-class="text-accent font-serif italic font-normal">Strategy first. <span class="text-accent font-serif italic font-normal" data-accent>Design with conviction.</span></p>
+                <a href="index.html#portfolio" data-edit-href="about.founder.link" data-label-href="Link" class="inline-flex items-center gap-2 text-accent hover:text-white transition duration-300 font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded">
+                    <span data-edit="about.founder.link_text" data-label="Link text">Visit portfolio</span> <span aria-hidden="true">&rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT THE STUDIO -->
+    <section id="about" class="relative bg-darkBg py-24 md:py-32 overflow-hidden" data-group="About - The studio">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[320px] h-[320px] md:w-[700px] md:h-[700px] bg-glow/20 blur-[150px] rounded-full pointer-events-none"></div>
+        <div class="relative max-w-[90rem] mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-14 lg:gap-24 items-center">
+                <div class="reveal">
+                    <p class="text-accent uppercase tracking-widest text-xs md:text-sm font-semibold mb-6" data-edit="about.studio.eyebrow" data-label="Small top text">About UB Studio</p>
+                    <h2 class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[0.95] text-textMain mb-10" data-edit="about.studio.title" data-label="Heading ([[word]] = orange italic)" data-accent-class="text-accent font-serif italic font-normal">One studio. Your whole <span class="text-accent font-serif italic font-normal" data-accent>online presence.</span></h2>
+                    <div class="space-y-6 text-textMuted text-lg md:text-xl leading-relaxed max-w-xl">
+                        <p data-edit="about.studio.p1" data-label="Paragraph 1">We design your website, build your social media presence, create engaging content, develop your brand identity, and manage your ads &mdash; all aligned with one clear brand strategy.</p>
+                        <p data-edit="about.studio.p2" data-label="Paragraph 2">We are based in Pakistan and work with business owners and founders locally and worldwide. Every project starts with a conversation, ends with something you own, and is led by people who care how it looks, how it sounds and how it performs.</p>
+                    </div>
+                </div>
+                <div class="reveal relative">
+                    <div class="absolute inset-0 bg-glow/20 blur-[100px] rounded-full pointer-events-none"></div>
+                    <div class="relative bg-cardBg border border-borderSubtle rounded-3xl p-8 md:p-10 transition-all duration-500 hover:border-accent hover:shadow-[0_0_40px_rgba(238,98,11,0.15)]">
+                        <p class="font-serif italic text-3xl text-white mb-2" data-edit="about.studio.card_title" data-label="List title">Everything, one brand</p>
+                        <ul>
+                    <li class="flex items-center gap-5 py-5 border-b border-borderSubtle last:border-0">
+                        <span class="flex shrink-0 w-11 h-11 items-center justify-center rounded-full bg-accent text-white text-sm font-semibold shadow-[0_0_20px_rgba(238,98,11,0.35)]">01</span>
+                        <div><p class="text-xl font-semibold text-textMain" data-edit="about.studio.item1.title" data-label="List item 1: title">Website</p><p class="mt-1 text-sm text-textMuted" data-edit="about.studio.item1.sub" data-label="List item 1: small text">Designed and built properly</p></div>
+                    </li>
+                    <li class="flex items-center gap-5 py-5 border-b border-borderSubtle last:border-0">
+                        <span class="flex shrink-0 w-11 h-11 items-center justify-center rounded-full bg-accent text-white text-sm font-semibold shadow-[0_0_20px_rgba(238,98,11,0.35)]">02</span>
+                        <div><p class="text-xl font-semibold text-textMain" data-edit="about.studio.item2.title" data-label="List item 2: title">Social media presence</p><p class="mt-1 text-sm text-textMuted" data-edit="about.studio.item2.sub" data-label="List item 2: small text">Profiles set up and managed</p></div>
+                    </li>
+                    <li class="flex items-center gap-5 py-5 border-b border-borderSubtle last:border-0">
+                        <span class="flex shrink-0 w-11 h-11 items-center justify-center rounded-full bg-accent text-white text-sm font-semibold shadow-[0_0_20px_rgba(238,98,11,0.35)]">03</span>
+                        <div><p class="text-xl font-semibold text-textMain" data-edit="about.studio.item3.title" data-label="List item 3: title">Engaging content</p><p class="mt-1 text-sm text-textMuted" data-edit="about.studio.item3.sub" data-label="List item 3: small text">Posts, creatives and stories</p></div>
+                    </li>
+                    <li class="flex items-center gap-5 py-5 border-b border-borderSubtle last:border-0">
+                        <span class="flex shrink-0 w-11 h-11 items-center justify-center rounded-full bg-accent text-white text-sm font-semibold shadow-[0_0_20px_rgba(238,98,11,0.35)]">04</span>
+                        <div><p class="text-xl font-semibold text-textMain" data-edit="about.studio.item4.title" data-label="List item 4: title">Brand identity</p><p class="mt-1 text-sm text-textMuted" data-edit="about.studio.item4.sub" data-label="List item 4: small text">Logo, colors and brand story</p></div>
+                    </li>
+                    <li class="flex items-center gap-5 py-5 border-b border-borderSubtle last:border-0">
+                        <span class="flex shrink-0 w-11 h-11 items-center justify-center rounded-full bg-accent text-white text-sm font-semibold shadow-[0_0_20px_rgba(238,98,11,0.35)]">05</span>
+                        <div><p class="text-xl font-semibold text-textMain" data-edit="about.studio.item5.title" data-label="List item 5: title">Ads management</p><p class="mt-1 text-sm text-textMuted" data-edit="about.studio.item5.sub" data-label="List item 5: small text">Meta and Google ads that bring buyers</p></div>
+                    </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW WE WORK -->
+    <section id="how-we-work" class="relative bg-darkBg py-24 md:py-32 overflow-hidden">
+        <div class="relative max-w-[90rem] mx-auto px-6">
+            <div class="reveal mb-16 md:mb-20 max-w-4xl" data-group="About - How we work">
+                <p class="text-accent uppercase tracking-widest text-xs md:text-sm font-semibold mb-6" data-edit="about.work.eyebrow" data-label="Small top text">How we work</p>
+                <h2 class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[0.95] text-textMain" data-edit="about.work.title" data-label="Heading ([[word]] = orange italic)" data-accent-class="text-accent font-serif italic font-normal">Four things we do not <span class="text-accent font-serif italic font-normal" data-accent>compromise on.</span></h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <article class="reveal group relative bg-cardBg border border-borderSubtle rounded-3xl p-8 transition-all duration-500 hover:border-accent hover:shadow-[0_0_40px_rgba(238,98,11,0.15)] overflow-hidden" data-group="About - How we work">
+                    <div class="absolute -top-24 -right-24 w-64 h-64 bg-glow/0 group-hover:bg-glow/30 blur-[80px] rounded-full transition-all duration-700 pointer-events-none"></div>
+                    <div class="relative">
+                        <span class="block text-6xl font-bold text-textMain/10 group-hover:text-accent/40 transition duration-500">01</span>
+                        <h3 class="mt-6 text-2xl font-semibold text-textMain" data-edit="about.work1.title" data-label="Card 1: title">Strategy first</h3>
+                        <p class="mt-3 text-textMuted leading-relaxed" data-edit="about.work1.text" data-label="Card 1: text">We learn your Services, your market and your customers before we design anything.</p>
+                    </div>
+                </article>
+                <article class="reveal group relative bg-cardBg border border-borderSubtle rounded-3xl p-8 transition-all duration-500 hover:border-accent hover:shadow-[0_0_40px_rgba(238,98,11,0.15)] overflow-hidden" data-group="About - How we work">
+                    <div class="absolute -top-24 -right-24 w-64 h-64 bg-glow/0 group-hover:bg-glow/30 blur-[80px] rounded-full transition-all duration-700 pointer-events-none"></div>
+                    <div class="relative">
+                        <span class="block text-6xl font-bold text-textMain/10 group-hover:text-accent/40 transition duration-500">02</span>
+                        <h3 class="mt-6 text-2xl font-semibold text-textMain" data-edit="about.work2.title" data-label="Card 2: title">Designed by people</h3>
+                        <p class="mt-3 text-textMuted leading-relaxed" data-edit="about.work2.text" data-label="Card 2: text">Every layout is designed with care. No lazy copy-paste templates.</p>
+                    </div>
+                </article>
+                <article class="reveal group relative bg-cardBg border border-borderSubtle rounded-3xl p-8 transition-all duration-500 hover:border-accent hover:shadow-[0_0_40px_rgba(238,98,11,0.15)] overflow-hidden" data-group="About - How we work">
+                    <div class="absolute -top-24 -right-24 w-64 h-64 bg-glow/0 group-hover:bg-glow/30 blur-[80px] rounded-full transition-all duration-700 pointer-events-none"></div>
+                    <div class="relative">
+                        <span class="block text-6xl font-bold text-textMain/10 group-hover:text-accent/40 transition duration-500">03</span>
+                        <h3 class="mt-6 text-2xl font-semibold text-textMain" data-edit="about.work3.title" data-label="Card 3: title">One system</h3>
+                        <p class="mt-3 text-textMuted leading-relaxed" data-edit="about.work3.text" data-label="Card 3: text">Website, ads and content come from one source, so nothing looks disconnected.</p>
+                    </div>
+                </article>
+                <article class="reveal group relative bg-cardBg border border-borderSubtle rounded-3xl p-8 transition-all duration-500 hover:border-accent hover:shadow-[0_0_40px_rgba(238,98,11,0.15)] overflow-hidden" data-group="About - How we work">
+                    <div class="absolute -top-24 -right-24 w-64 h-64 bg-glow/0 group-hover:bg-glow/30 blur-[80px] rounded-full transition-all duration-700 pointer-events-none"></div>
+                    <div class="relative">
+                        <span class="block text-6xl font-bold text-textMain/10 group-hover:text-accent/40 transition duration-500">04</span>
+                        <h3 class="mt-6 text-2xl font-semibold text-textMain" data-edit="about.work4.title" data-label="Card 4: title">Built to run</h3>
+                        <p class="mt-3 text-textMuted leading-relaxed" data-edit="about.work4.text" data-label="Card 4: text">You own everything, and we hand it over so you never depend on us.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="relative bg-darkBg py-24 md:py-32 overflow-hidden">
+        <div class="absolute bottom-0 left-0 w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-glow/20 blur-[150px] rounded-full pointer-events-none"></div>
+        <div class="relative max-w-[90rem] mx-auto px-6">
+            <div class="reveal mb-16 md:mb-24" data-group="About - Process">
+                <p class="text-accent uppercase tracking-widest text-xs md:text-sm font-semibold mb-6" data-edit="about.process.eyebrow" data-label="Small top text">The process</p>
+                <h2 class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[0.95] text-textMain" data-edit="about.process.title" data-label="Heading">Three steps.</h2>
+            </div>
+            <ol class="relative grid gap-12 md:grid-cols-3 md:gap-8">
+                <span aria-hidden="true" class="absolute left-6 top-6 bottom-6 w-px bg-borderSubtle md:left-6 md:right-6 md:top-6 md:bottom-auto md:w-auto md:h-px"></span>
+                <li class="reveal relative pl-20 md:pl-0" data-group="About - Process">
+                    <span class="absolute left-0 top-0 md:static flex w-12 h-12 items-center justify-center rounded-full bg-accent text-white font-semibold shadow-[0_0_20px_rgba(238,98,11,0.4)]">01</span>
+                    <h3 class="md:mt-8 text-2xl font-semibold text-textMain" data-edit="about.step1.title" data-label="Step 1: title">Your story, our strategy</h3>
+                    <p class="mt-3 text-textMuted leading-relaxed" data-edit="about.step1.text" data-label="Step 1: text">We start from your unique experience, expertise, and personality—not from a cookie-cutter template. We build a brand that feels authentically you.</p>
+                </li>
+                <li class="reveal relative pl-20 md:pl-0" data-group="About - Process">
+                    <span class="absolute left-0 top-0 md:static flex w-12 h-12 items-center justify-center rounded-full bg-accent text-white font-semibold shadow-[0_0_20px_rgba(238,98,11,0.4)]">02</span>
+                    <h3 class="md:mt-8 text-2xl font-semibold text-textMain" data-edit="about.step2.title" data-label="Step 2: title">Systems that convert</h3>
+                    <p class="mt-3 text-textMuted leading-relaxed" data-edit="about.step2.text" data-label="Step 2: text">Aesthetics alone don't pay the bills. Your website, digital ads, and lead management systems work seamlessly together so attention becomes paying clients.</p>
+                </li>
+                <li class="reveal relative pl-20 md:pl-0" data-group="About - Process">
+                    <span class="absolute left-0 top-0 md:static flex w-12 h-12 items-center justify-center rounded-full bg-accent text-white font-semibold shadow-[0_0_20px_rgba(238,98,11,0.4)]">03</span>
+                    <h3 class="md:mt-8 text-2xl font-semibold text-textMain" data-edit="about.step3.title" data-label="Step 3: title">Built for you, or with you</h3>
+                    <p class="mt-3 text-textMuted leading-relaxed" data-edit="about.step3.text" data-label="Step 3: text">Whether you want a full-service &quot;done-for-you&quot; digital takeover or hands-on collaboration, we adapt to your schedule and preference.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="what-next" class="relative bg-darkBg py-24 md:py-32 overflow-hidden scroll-mt-24" data-group="About - Call to action">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] md:w-[600px] md:h-[600px] bg-glow/25 blur-[150px] rounded-full pointer-events-none"></div>
+        <div class="relative max-w-4xl mx-auto px-6 text-center">
+            <div class="reveal">
+                <p class="text-accent uppercase tracking-widest text-xs md:text-sm font-semibold mb-6" data-edit="about.cta.eyebrow" data-label="Small top text">What next</p>
+                <h2 class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[0.95] text-textMain mb-8" data-edit="about.cta.title" data-label="Heading ([[word]] = orange italic)" data-accent-class="text-accent font-serif italic font-normal">Tell us about your <span class="text-accent font-serif italic font-normal" data-accent>business.</span></h2>
+                <p class="text-textMuted text-lg md:text-xl leading-relaxed max-w-2xl mx-auto mb-12" data-edit="about.cta.text" data-label="Paragraph">Book a call. We will listen first, then tell you where we would start.</p>
+                <a href="index.html#contact" data-edit-href="about.cta.link" data-label-href="Button link" class="inline-flex items-center justify-center gap-2 bg-accent hover:bg-orange-600 text-white font-medium px-10 py-4 rounded-full transition duration-300 shadow-[0_0_20px_rgba(238,98,11,0.3)] hover:shadow-[0_0_25px_rgba(238,98,11,0.5)]">
+                    <span data-edit="about.cta.btn" data-label="Button text">Book a call</span> <span aria-hidden="true">&rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="config.js"></script>
+    <script src="assets/defaults.js"></script>
+    <script src="assets/site.js"></script>
+</body>
+</html>
