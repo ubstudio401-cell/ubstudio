@@ -1,0 +1,155 @@
+// Fallback content shown if the database is empty or unreachable.
+window.UB_DEFAULTS = {
+  "portfolio": [
+    {
+      "id": 1,
+      "sort_order": 10,
+      "brand_label": "Esquire",
+      "brand_style": "serif",
+      "highlight": false,
+      "line1": "MEDICAL",
+      "line2": "PROFESSIONALS",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 2,
+      "sort_order": 20,
+      "brand_label": "DAZED",
+      "brand_style": "sans",
+      "highlight": false,
+      "line1": "EDUCATIONAL",
+      "line2": "PROFESSIONAL",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 3,
+      "sort_order": 30,
+      "brand_label": "BEHIND THE BLINDS",
+      "brand_style": "sans",
+      "highlight": false,
+      "line1": "ATTENDENT",
+      "line2": "ACADEMIC AGENCY",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 4,
+      "sort_order": 40,
+      "brand_label": "WIO-CY",
+      "brand_style": "serif",
+      "highlight": true,
+      "line1": "LEGAL SPHERE",
+      "line2": "TO UNCHART",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 5,
+      "sort_order": 50,
+      "brand_label": "Freeding",
+      "brand_style": "serif",
+      "highlight": false,
+      "line1": "WELLING GF",
+      "line2": "CONTRACTING PLAIDS",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 6,
+      "sort_order": 60,
+      "brand_label": "GLASS",
+      "brand_style": "sans",
+      "highlight": false,
+      "line1": "STRATEGIC",
+      "line2": "CONSULTING",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 7,
+      "sort_order": 70,
+      "brand_label": "VESTAL",
+      "brand_style": "serif",
+      "highlight": false,
+      "line1": "CREATIVE",
+      "line2": "FREELANCE BRAND",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 8,
+      "sort_order": 80,
+      "brand_label": "ELLE",
+      "brand_style": "sans",
+      "highlight": false,
+      "line1": "SURGICAL",
+      "line2": "CLINIC PRACTICE",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 9,
+      "sort_order": 90,
+      "brand_label": "CULTURE",
+      "brand_style": "sans",
+      "highlight": true,
+      "line1": "ACADEMIC",
+      "line2": "EXCELLENCE",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    },
+    {
+      "id": 10,
+      "sort_order": 100,
+      "brand_label": "1883",
+      "brand_style": "serif",
+      "highlight": false,
+      "line1": "EXECUTIVE",
+      "line2": "BUSINESS COACH",
+      "client": "",
+      "tag": "",
+      "image_url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop",
+      "link_url": "",
+      "is_visible": true
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "sort_order": 10,
+      "quote": "ub Studio didn't just build a website; they engineered a complete digital identity that immediately positioned me as a premium choice in my city. My patient inquiries doubled within two months.",
+      "author": "Dr. Salman Ahmad",
+      "role": "Orthopedic Surgeon",
+      "is_visible": true
+    }
+  ]
+};
